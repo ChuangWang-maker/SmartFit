@@ -1,0 +1,5 @@
+com\speedyjob\smartfit\service\AiAnalysisService.class
+com\speedyjob\smartfit\service\provider\OpenAiCompatibleProvider.class
+com\speedyjob\smartfit\controller\SmartFitController.class
+com\speedyjob\smartfit\SmartFitApplication.class
+com\speedyjob\smartfit\service\FileParserService.class
